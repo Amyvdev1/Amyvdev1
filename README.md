@@ -1,3 +1,55 @@
+# Amy Villa — Full-Stack & AI Systems Engineer (Python / TypeScript)
+
+
+
+I build deterministic full-stack applications, human-in-the-loop (HITL) agentic workflows, and fault-tolerant API integrations. My engineering methodology focuses on replacing fragile AI improvisation with **strict state machines, cryptographic webhook verification, typed schema contracts (Pydantic/Zod), and reproducible test suites (800+ automated tests shipped)**.
+
+### Production SaaS Architectures (Private / Commercial)
+
+* **Human-in-the-Loop (HITL) Multi-Agent Operations Platform:** Full-stack orchestration engine (TypeScript, React, Node 24) featuring task runtime recovery, multi-party transaction rooms, pipeline attribution, and strict approval gates. **Verified across 600+ automated web tests and 15 analytics suites.**
+* **B2B Commercial Procurement & Document Discrepancy Engine:** Automated multi-document diffing engine comparing supplier quotes, purchase orders, and confirmations across pricing, freight, incoterms, and specifications with confidence scoring. **100% detection of 20 critical discrepancy cases across a 60-pair synthetic benchmark.**
+* **Encrypted Bilingual Professional Matching Platform:** Bilingual (EN/ES) matching engine with automated credit-reservation lifecycles, encrypted messaging, RBAC admin queues, and Stripe webhook billing. **Verified via 166 automated unit/integration tests and 26 Playwright E2E browser journeys.**
+
+
+
+### Featured Engineering Publications & Architectural Deep-Dives (`medium.com/@amyv.dev`)
+
+- **[The Most Important AI Product Feature May Be the Next Action](https://medium.com/@amyv.dev/the-most-important-ai-product-feature-may-be-the-next-action-9705fed201f0)**
+  - *Core Thesis:* Why production AI systems and tool-calling agents must emit structured next-action recovery contracts and deterministic state transitions rather than raw text when operations fail.
+  - *Linked Proof:* ForgeFlow AI Automation & HITL Multi-Agent Platform
+  - [Companion repository: forgeflow-ai-automation](https://github.com/Amyvdev1/forgeflow-ai-automation)
+- **[AI Agents Are Becoming Economic Systems](https://medium.com/@amyv.dev/ai-agents-are-becoming-economic-systems-not-just-software-features-1a7f64257dc1)**
+  - *Core Thesis:* Designing bounded agency, conversation/credit reservation lifecycles, and mandatory human-in-the-loop (HITL) financial authorization gates in B2B workflows.
+  - *Linked Proof:* Encrypted Bilingual Matching Platform (credit reservation lifecycle) & B2B Document Discrepancy Engine
+- **[When Completed Is Not Complete](https://medium.com/@amyv.dev/when-completed-is-not-complete-a98fd03f2a27)**
+  - *Core Thesis:* Preventing silent downstream data corruption in asynchronous batch APIs when transport-level HTTP 200/"completed" flags mask partial item failures or truncated pagination.
+  - *Linked Proof:* olostep-integration-reliability-lab (9 deterministic async failure scenarios)
+  - [Companion repository: olostep-integration-reliability-lab](https://github.com/Amyvdev1/olostep-integration-reliability-lab)
+- **[A Valid Signature Is Not Replay Protection](https://medium.com/@amyv.dev/a-valid-signature-is-not-replay-protection-5b0bc4b615d2)**
+  - *Core Thesis:* Why cryptographic HMAC-SHA256 verification alone is insufficient without signed timestamp tolerance windows, persistent event identity ledgers, and atomic database rollbacks.
+  - *Linked Proof:* webhook-trust-lab (39 deterministic security tests)
+  - [Companion repository: webhook-trust-lab](https://github.com/Amyvdev1/webhook-trust-lab)
+- **[Turning Security Evidence into Developer Action](https://medium.com/@amyv.dev/turning-security-evidence-into-developer-action-bc1733d2bf99)**
+  - *Core Thesis:* Bridging the gap between static OpenAPI/security claims and runtime verification using reproducible claim ledgers and explainable contract diagnostics.
+  - *Linked Proof:* dx-orbit & hookforge-sdk
+  - [Companion repository: dx-orbit](https://github.com/Amyvdev1/dx-orbit)
+  - [Companion repository: hookforge-sdk](https://github.com/Amyvdev1/hookforge-sdk)
+
+### Open-Source Engineering Labs (Public Repositories)
+
+* **[webhook-trust-lab](https://github.com/Amyvdev1/webhook-trust-lab) (Python / SQLite / AppSec):** Deterministic webhook security reference architecture enforcing HMAC-SHA256 verification, signed timestamp replay windows, concurrent delivery locking, and atomic SQLite rollbacks (**39 deterministic tests, 9 failure scenarios**).
+* **[olostep-integration-reliability-lab](https://github.com/Amyvdev1/olostep-integration-reliability-lab) (Python / Async APIs):** Asynchronous batch-processing and fault-recovery harness handling polling, pagination, partial dataset failures, and idempotent retries across **9 offline failure scenarios**.
+* **[dx-orbit](https://github.com/Amyvdev1/dx-orbit) & [hookforge-sdk](https://github.com/Amyvdev1/hookforge-sdk) (Python / TypeScript / OpenAPI):** Explainable OpenAPI contract gap analyzer and type-safe TypeScript SDK generator enforcing predictable API error contracts.
+* **[signalos-developer-experience-platform](https://github.com/Amyvdev1/signalos-developer-experience-platform) (TypeScript / React / Node 24 / Zod):** 5-application ecosystem (`MailTrace DX Lab`, `ClearRoute API`, `ForgeFlow`, `AccessPath Console`) testing out-of-order events, RBAC state transitions, and accessible error recovery.
+
+
+
+**Stack:** `Python` `FastAPI` `TypeScript` `React` `Next.js` `Node 24` `SQLite` `Pydantic` `Zod` `Playwright` `Vitest` `Pytest` `Docker` `GitHub Actions`
+
+---
+
+---
+
 # Amy V
 
 ### Technical writing · API reliability · Developer education
