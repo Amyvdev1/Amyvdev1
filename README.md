@@ -12,6 +12,34 @@ I build deterministic full-stack applications, human-in-the-loop (HITL) agentic 
 
 
 
+### Commercial Stealth Architectures — System Flow Overview
+
+```mermaid
+flowchart LR
+    A[User or webhook input] --> B[Authentication and schema validation]
+    B --> C[Deterministic state machine]
+    C --> D{Sensitive action?}
+    D -->|Yes| E[Human approval queue]
+    D -->|No| F[Execution and audit ledger]
+    E -->|Approved and scope unchanged| F
+    E -->|Blocked or expired| G[Structured fallback and recovery]
+```
+
+The diagram summarizes a shared design approach. Provider-specific webhook signatures, human identity, tenant scope and approval consumption are enforced at their respective boundaries.
+
+| Architecture | Engineering focus | Evidence |
+|---|---|---|
+| HITL Multi-Agent Operations | Scoped approvals, argument binding, recovery and auditability | Public reference tests; private-suite receipt reconciliation pending |
+| B2B Document Discrepancy Engine | Provenance-aware comparisons and explicit uncertainty | Historical synthetic benchmark: 60/60 pairs, 20/20 critical findings, zero unsupported critical findings |
+| Encrypted Bilingual Matching | Credit lifecycle, role boundaries and encrypted messaging | Historical release gate: 166 tests and 26 browser journeys |
+
+Public architecture showcases expose synthetic contracts and independently authored utilities while retaining commercial implementations privately. 
+- [b2b-procurement-discrepancy-benchmark](https://github.com/Amyvdev1/b2b-procurement-discrepancy-benchmark)
+- [encrypted-bilingual-matching-architecture](https://github.com/Amyvdev1/encrypted-bilingual-matching-architecture)
+- [hitl-agent-operations-architecture](https://github.com/Amyvdev1/hitl-agent-operations-architecture)
+
+
+
 ### Featured Engineering Publications & Architectural Deep-Dives (`medium.com/@amyv.dev`)
 
 - **[The Most Important AI Product Feature May Be the Next Action](https://medium.com/@amyv.dev/the-most-important-ai-product-feature-may-be-the-next-action-9705fed201f0)**
