@@ -4,6 +4,20 @@
 
 I build deterministic full-stack applications, human-in-the-loop (HITL) agentic workflows, and fault-tolerant API integrations. My engineering methodology focuses on replacing fragile AI improvisation with **strict state machines, cryptographic webhook verification, typed schema contracts (Pydantic/Zod), and reproducible test suites (800+ automated tests shipped)**.
 
+### Recognized AI Product Delivery — Agentplace
+
+**Mia · AMMA Aesthetics | Agent Games: Main Street Edition | December 4–7, 2026**
+
+Built and publicly deployed an AI concierge in the Medspa track during a 72-hour hackathon. Mia compares AMMA Aesthetics' published menu with other Florida clinics, using real public business information and clearly identified test data.
+
+Agentplace CEO and judge **Uladzislau Yanchanka** confirmed that the project met every submission requirement and recommended me for roles involving **AI agents, automation, and product building**.
+
+> “Shipping a complete, public product in 72 hours takes focus, sound judgment about scope, and the ability to turn a real customer problem into something people can actually use. Amy demonstrated all three.”
+
+- [Certificate of completion](credentials/agentplace/Agent_Games_Certificate_AG-MS-084_Amy_Villa.pdf)
+- [CEO recommendation letter](credentials/agentplace/Agent_Games_Recommendation_AG-MS-084_Amy_Villa.pdf)
+- **Issued:** December 10, 2026 · **Credential/reference:** AG-MS-084 · **Issuer:** Agentplace
+
 ### Production SaaS Architectures (Private / Commercial)
 
 * **Human-in-the-Loop (HITL) Multi-Agent Operations Platform:** Full-stack orchestration engine (TypeScript, React, Node 24) featuring task runtime recovery, multi-party transaction rooms, pipeline attribution, and strict approval gates. **Verified across 600+ automated web tests and 15 analytics suites.**
@@ -86,7 +100,7 @@ I build software and write the documentation that makes it usable. My work conne
 
 My approach starts with a working example: reproduce the behavior, test the difficult paths, explain the tradeoffs, and give the reader a clear next step. The result is a body of independent projects with source code, tests, technical reports, and walkthroughs you can inspect together.
 
-**[Portfolio](https://amy-villa-signal-gallery.vercel.app/) · [Engineering evidence](https://amy-villa-signal-gallery.vercel.app/recruiter-proof) · [LinkedIn](https://www.linkedin.com/in/amy-villa-5830aa433/) · [Medium](https://medium.com/@amyv.dev) · [Contact](mailto:amyv.dev@gmail.com)**
+**[Portfolio](https://amy-villa-signal-gallery.vercel.app/) · [Engineering evidence](https://amy-villa-signal-gallery.vercel.app/recruiter-proof) · [LinkedIn](https://www.linkedin.com/in/amy-v-5830aa433/) · [Medium](https://medium.com/@amyv.dev) · [Contact](mailto:amyv.dev@gmail.com)**
 
 ## Start with the evidence
 
