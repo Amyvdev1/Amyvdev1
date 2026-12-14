@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-labelledby="title desc">
+  <title id="title">Amy Villa — Full-Stack &amp; AI Systems Engineer</title>
+  <desc id="desc">Python and TypeScript. Agentic workflows, API reliability, and developer infrastructure.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101d2d"/><stop offset="1" stop-color="#071119"/></linearGradient>
+    <linearGradient id="line"><stop stop-color="#d5b57d"/><stop offset="1" stop-color="#72d7c4"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#b3c8d8" stroke-opacity=".06"/></pattern>
+  </defs>
+  <rect width="1280" height="400" rx="16" fill="url(#bg)"/>
+  <rect width="1280" height="400" rx="16" fill="url(#grid)"/>
+  <path d="M56 52H1224" stroke="url(#line)" stroke-opacity=".55"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="58" y="92" fill="#d5b57d" font-size="13" letter-spacing="4">SOFTWARE · SYSTEMS · HUMAN JUDGMENT</text>
+    <text x="54" y="178" fill="#f6f2e9" font-size="76" font-weight="700" letter-spacing="-3">Amy Villa</text>
+    <text x="58" y="224" fill="#e4d2b4" font-size="28">Full-Stack &amp; AI Systems Engineer</text>
+    <text x="58" y="267" fill="#b7c5d1" font-size="19">Agentic workflows. Reliable APIs. Clear developer experiences.</text>
+    <g fill="#c6d1d9" font-size="13" letter-spacing="1.5">
+      <text x="58" y="338">PYTHON / TYPESCRIPT</text>
+      <text x="306" y="338">BUILD → VERIFY → EXPLAIN</text>
+    </g>
+  </g>
+  <g transform="translate(998 208)" fill="none">
+    <circle r="124" stroke="#d5b57d" stroke-opacity=".2"/>
+    <circle r="94" stroke="#72d7c4" stroke-opacity=".25" stroke-dasharray="3 10"/>
+    <path d="M-104-68H-42L0-16L64-68H104M-104 68H-42L0 16L64 68H104M0-124V-36M0 36V124" stroke="url(#line)" stroke-width="2"/>
+    <rect x="-32" y="-32" width="64" height="64" rx="14" fill="#102831" stroke="#72d7c4"/>
+    <text x="0" y="9" text-anchor="middle" fill="#e4d2b4" font-family="Arial, sans-serif" font-size="24" font-weight="700">AV</text>
+    <g fill="#d5b57d"><circle cx="-104" cy="-68" r="5"/><circle cx="104" cy="-68" r="5"/><circle cx="-104" cy="68" r="5"/><circle cx="104" cy="68" r="5"/></g>
+  </g>
+  <text x="1224" y="363" text-anchor="end" fill="#8195a6" font-family="Arial, sans-serif" font-size="11" letter-spacing="3">ENGINEERING WITH INTENT</text>
+</svg>

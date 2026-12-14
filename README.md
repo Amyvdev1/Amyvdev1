@@ -1,10 +1,81 @@
+![Amy Villa — Full-Stack & AI Systems Engineer](assets/profile-header.svg)
+
+<p align="center">
+  <a href="https://amy-villa-signal-gallery.vercel.app/"><b>PORTFOLIO</b></a> &nbsp; / &nbsp;
+  <a href="https://amy-villa-signal-gallery.vercel.app/recruiter-proof"><b>ENGINEERING EVIDENCE</b></a> &nbsp; / &nbsp;
+  <a href="https://medium.com/@amyv.dev"><b>WRITING</b></a> &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/amy-v-5830aa433/"><b>LINKEDIN</b></a> &nbsp; / &nbsp;
+  <a href="mailto:amyv.dev@gmail.com"><b>CONTACT</b></a>
+</p>
+
 # Amy Villa — Full-Stack & AI Systems Engineer (Python / TypeScript)
 
 
 
 I build deterministic full-stack applications, human-in-the-loop (HITL) agentic workflows, and fault-tolerant API integrations. My engineering methodology focuses on replacing fragile AI improvisation with **strict state machines, cryptographic webhook verification, typed schema contracts (Pydantic/Zod), and reproducible test suites (800+ automated tests shipped)**.
 
-### Recognized AI Product Delivery — Agentplace
+## Selected engineering work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**01 / SYSTEMS & WORKFLOWS**
+
+### [SignalOS](https://github.com/Amyvdev1/signalos-developer-experience-platform)
+
+One investigation connects API contracts, recovery, scoped agent approvals and a persistent evidence trail.
+
+`React` `TypeScript` `Node.js` `SQLite`
+
+[Explore the case study →](https://amy-villa-signal-gallery.vercel.app/projects/signalos-developer-experience-platform)
+
+</td>
+<td width="50%" valign="top">
+
+**02 / SECURITY & RELIABILITY**
+
+### [Webhook Trust Lab](https://github.com/Amyvdev1/webhook-trust-lab)
+
+From signed request to safe processing: HMAC verification, replay protection, event identity and atomic rollback.
+
+`Python` `SQLite` `39 deterministic tests`
+
+[Inspect the implementation →](https://github.com/Amyvdev1/webhook-trust-lab)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**03 / SDK & DEVELOPER EXPERIENCE**
+
+### [HookForge SDK](https://github.com/Amyvdev1/hookforge-sdk)
+
+A generated TypeScript SDK with runnable examples, HTTP verification and a developer-experience report.
+
+`TypeScript` `OpenAPI` `SDK documentation`
+
+[Read the DX report →](https://github.com/Amyvdev1/hookforge-sdk/blob/main/report.md)
+
+</td>
+<td width="50%" valign="top">
+
+**04 / ASYNCHRONOUS RECOVERY**
+
+### [Olostep Reliability Lab](https://github.com/Amyvdev1/olostep-integration-reliability-lab)
+
+Make polling, pagination, partial results and deliberate recovery inspectable across nine failure scenarios.
+
+`Python` `REST APIs` `Recovery workflows`
+
+[Explore the case study →](https://amy-villa-signal-gallery.vercel.app/projects/olostep-integration-reliability-lab)
+
+</td>
+</tr>
+</table>
+
+## Recognized AI Product Delivery — Agentplace
 
 **Mia · AMMA Aesthetics | Agent Games: Main Street Edition | December 4–7, 2026**
 
@@ -18,13 +89,19 @@ Agentplace CEO and judge **Uladzislau Yanchanka** confirmed that the project met
 - [CEO recommendation letter](credentials/agentplace/Agent_Games_Recommendation_AG-MS-084_Amy_Villa.pdf)
 - **Issued:** December 10, 2026 · **Credential/reference:** AG-MS-084 · **Issuer:** Agentplace
 
-### Production SaaS Architectures (Private / Commercial)
+
+---
+
+## Production SaaS Architectures (Private / Commercial)
 
 * **Human-in-the-Loop (HITL) Multi-Agent Operations Platform:** Full-stack orchestration engine (TypeScript, React, Node 24) featuring task runtime recovery, multi-party transaction rooms, pipeline attribution, and strict approval gates. **Verified across 600+ automated web tests and 15 analytics suites.**
 * **B2B Commercial Procurement & Document Discrepancy Engine:** Automated multi-document diffing engine comparing supplier quotes, purchase orders, and confirmations across pricing, freight, incoterms, and specifications with confidence scoring. **100% detection of 20 critical discrepancy cases across a 60-pair synthetic benchmark.**
 * **Encrypted Bilingual Professional Matching Platform:** Bilingual (EN/ES) matching engine with automated credit-reservation lifecycles, encrypted messaging, RBAC admin queues, and Stripe webhook billing. **Verified via 166 automated unit/integration tests and 26 Playwright E2E browser journeys.**
 
 
+
+<details>
+<summary><b>Explore the system flow, architecture references and evidence</b></summary>
 
 ### Commercial Stealth Architectures — System Flow Overview
 
@@ -54,7 +131,10 @@ Public architecture showcases expose synthetic contracts and independently autho
 
 
 
-### Featured Engineering Publications & Architectural Deep-Dives (`medium.com/@amyv.dev`)
+
+</details>
+
+## Featured Engineering Publications & Architectural Deep-Dives (`medium.com/@amyv.dev`)
 
 - **[The Most Important AI Product Feature May Be the Next Action](https://medium.com/@amyv.dev/the-most-important-ai-product-feature-may-be-the-next-action-9705fed201f0)**
   - *Core Thesis:* Why production AI systems and tool-calling agents must emit structured next-action recovery contracts and deterministic state transitions rather than raw text when operations fail.
@@ -77,22 +157,11 @@ Public architecture showcases expose synthetic contracts and independently autho
   - [Companion repository: dx-orbit](https://github.com/Amyvdev1/dx-orbit)
   - [Companion repository: hookforge-sdk](https://github.com/Amyvdev1/hookforge-sdk)
 
-### Open-Source Engineering Labs (Public Repositories)
-
-* **[webhook-trust-lab](https://github.com/Amyvdev1/webhook-trust-lab) (Python / SQLite / AppSec):** Deterministic webhook security reference architecture enforcing HMAC-SHA256 verification, signed timestamp replay windows, concurrent delivery locking, and atomic SQLite rollbacks (**39 deterministic tests, 9 failure scenarios**).
-* **[olostep-integration-reliability-lab](https://github.com/Amyvdev1/olostep-integration-reliability-lab) (Python / Async APIs):** Asynchronous batch-processing and fault-recovery harness handling polling, pagination, partial dataset failures, and idempotent retries across **9 offline failure scenarios**.
-* **[dx-orbit](https://github.com/Amyvdev1/dx-orbit) & [hookforge-sdk](https://github.com/Amyvdev1/hookforge-sdk) (Python / TypeScript / OpenAPI):** Explainable OpenAPI contract gap analyzer and type-safe TypeScript SDK generator enforcing predictable API error contracts.
-* **[signalos-developer-experience-platform](https://github.com/Amyvdev1/signalos-developer-experience-platform) (TypeScript / React / Node 24 / Zod):** 5-application ecosystem (`MailTrace DX Lab`, `ClearRoute API`, `ForgeFlow`, `AccessPath Console`) testing out-of-order events, RBAC state transitions, and accessible error recovery.
-
-
-
-**Stack:** `Python` `FastAPI` `TypeScript` `React` `Next.js` `Node 24` `SQLite` `Pydantic` `Zod` `Playwright` `Vitest` `Pytest` `Docker` `GitHub Actions`
 
 ---
 
----
-
-# Amy V
+<details>
+<summary><b>Explore the complete engineering catalog, writing and implementation notes</b></summary>
 
 ### Technical writing · API reliability · Developer education
 
@@ -219,3 +288,11 @@ These five applications use React, Node 24 and SQLite, with local setup, tests, 
 **Working stack:** TypeScript · React · Node.js · Python · FastAPI · Pydantic · Zod · REST/OpenAPI · JSON Schema · SQLite · pytest · Vitest · Playwright · Docker · GitHub Actions
 
 **Evidence boundary:** These are independent engineering projects. Simulated payments, agent execution, feedback and onboarding sessions are labelled. Forecasts are not measured savings; tests and local verification do not imply production adoption, scale, authenticated security or customer outcomes. Each repository documents its own implemented scope and limitations.
+
+</details>
+
+## Working stack
+
+`Python` `TypeScript` `React` `Next.js` `Node.js` `FastAPI` `Pydantic` `Zod` `PostgreSQL` `SQLite` `Playwright` `Vitest` `Pytest` `Docker` `GitHub Actions`
+
+**Have a workflow, API or AI product to build?** [Explore my work](https://amy-villa-signal-gallery.vercel.app/) · [Start a conversation](mailto:amyv.dev@gmail.com)
