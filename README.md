@@ -1,4 +1,4 @@
-![Amy Villa — Full-Stack & AI Systems Engineer](assets/profile-header.svg)
+![Amy Villa — Full-Stack & AI Systems Engineer]
 
 <p align="center">
   <a href="https://amy-villa-signal-gallery.vercel.app/"><b>PORTFOLIO</b></a> &nbsp; / &nbsp;
